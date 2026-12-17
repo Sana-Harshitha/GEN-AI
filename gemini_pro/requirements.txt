@@ -1,0 +1,6 @@
+
+langchain-google-genai
+google-genai
+google-generativeai
+streamlit
+python-dotenv
