@@ -7,6 +7,7 @@ load_dotenv()
 
 model = ChatGoogleGenerativeAI(
     model="gemini-3.1-flash-lite",
+    
     max_retries=0,
     timeout=60,
 )

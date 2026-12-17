@@ -13,7 +13,7 @@ model = ChatGoogleGenerativeAI(
     timeout=60,
 )
 
-# 2. Define the Chat Prompt Template using tuples and MessagesPlaceholder (matching the video's pattern)
+# 2. Define the Chat Prompt Template using tuples and MessagesPlaceholder 
 chat_prompt = ChatPromptTemplate.from_messages([
     ("system", "You are a helpful assistant. Answer all queries accurately."),
     MessagesPlaceholder(variable_name="chat_history"),

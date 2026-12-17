@@ -25,3 +25,4 @@ while True:
     result = model.invoke(chat_history)
     chat_history.append(AIMessage(content=result.text))
     print("AI:", result.text)
+ 
